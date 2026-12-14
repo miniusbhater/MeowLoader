@@ -21,7 +21,6 @@ Open `MeowInjector.exe` and then enter the executable name of any running progra
 
 If it was successful you should be presented with the MeowLoader window and see this in the injector:
 
-<img width="565" height="322.5" alt="image" src="https://github.com/user-attachments/assets/f0c85c18-b595-45af-a652-c7ec7424e0e3" />
 
 ## Troubleshooting
 
@@ -37,7 +36,6 @@ To find the correct executable name:
 4. Click **Open file location**.
 5. Use the executable name shown there (without the `.exe` extension).
 
-<img width="565" height="322.5" alt="image" src="https://github.com/user-attachments/assets/bea068e1-75fa-47bb-8942-33286a7f47ac" />
 
 </details>
 
